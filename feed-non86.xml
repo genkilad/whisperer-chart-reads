@@ -11,13 +11,13 @@
   <itunes:block>yes</itunes:block>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <itunes:image href="https://genkilad.github.io/whisperer-chart-reads/cover-non86.png"/>
-  <image><url>https://genkilad.github.io/whisperer-chart-reads/cover-non86.png</url><title>Whisperer-non-86 chart read</title><link>https://genkilad.github.io/whisperer-chart-reads/</link></image>
+  <itunes:image href="https://github.com/genkilad/whisperer-chart-reads/releases/download/v2026-12-11/cover-non86.png"/>
+  <image><url>https://github.com/genkilad/whisperer-chart-reads/releases/download/v2026-12-11/cover-non86.png</url><title>Whisperer-non-86 chart read</title><link>https://genkilad.github.io/whisperer-chart-reads/</link></image>
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <item>
    <title>Whisperer-non-86 chart read, 2026-12-11</title>
    <description>Chart read for the 2026-12-11 close: a short-covering bounce led by the most damaged names, rotation away from the autumn leadership, WhiteFiber basing, Baidu sponsorship, and what confirms or invalidates the read.</description>
-   <enclosure url="https://genkilad.github.io/whisperer-chart-reads/chart-read-non86-2026-12-11.mp3" length="6772269" type="audio/mpeg"/>
+   <enclosure url="https://github.com/genkilad/whisperer-chart-reads/releases/download/v2026-12-11/chart-read-non86-2026-12-11.mp3" length="6772269" type="audio/mpeg"/>
    <guid isPermaLink="false">chart-read-non86-2026-12-11</guid>
    <pubDate>Sat, 12 Dec 2026 21:00:00 +0900</pubDate>
    <itunes:duration>00:07:03</itunes:duration>
