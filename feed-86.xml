@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Whisperer-86 chart read</title>
+  <link>https://genkilad.github.io/whisperer-chart-reads/</link>
+  <atom:link href="https://genkilad.github.io/whisperer-chart-reads/feed-86.xml" rel="self" type="application/rss+xml"/>
+  <description>Original chart-read commentary on the day's charts for the core 86 names: what stood out, why it matters, and what would confirm or invalidate the read.</description>
+  <language>en-gb</language>
+  <itunes:author>Whisperer-86 chart read</itunes:author>
+  <itunes:summary>Original chart-read commentary on the day's charts for the core 86 names: what stood out, why it matters, and what would confirm or invalidate the read.</itunes:summary>
+  <itunes:block>yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://genkilad.github.io/whisperer-chart-reads/cover-86.png"/>
+  <image><url>https://genkilad.github.io/whisperer-chart-reads/cover-86.png</url><title>Whisperer-86 chart read</title><link>https://genkilad.github.io/whisperer-chart-reads/</link></image>
+  <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+  <item>
+   <title>Whisperer-86 chart read, 2026-12-11</title>
+   <description>Chart read for the 2026-12-11 close: the Friday bounce in semiconductors and AI hardware after Thursday's flush, Coinbase weakness, index trend versus timing, Broadcom leadership, and what confirms or kills the bounce case.</description>
+   <enclosure url="https://genkilad.github.io/whisperer-chart-reads/chart-read-86-2026-12-11.mp3" length="4246701" type="audio/mpeg"/>
+   <guid isPermaLink="false">chart-read-86-2026-12-11</guid>
+   <pubDate>Sat, 12 Dec 2026 21:00:00 +0900</pubDate>
+   <itunes:duration>00:04:25</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+ </channel>
+</rss>
